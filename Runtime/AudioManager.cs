@@ -3,9 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
-using FMOD.Studio;
 using FMODUnity;
 using Z3.Utils;
+using EventInstance = FMOD.Studio.EventInstance;
+using VCA = FMOD.Studio.VCA;
 
 namespace Z3.Audio.FMODIntegration
 {
