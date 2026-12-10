@@ -1,9 +1,11 @@
-﻿using UnityEngine;
+﻿using Unity.Scripting.LifecycleManagement;
+using UnityEngine;
 using UnityEngine.EventSystems;
 
 namespace Z3.Audio.FMODIntegration
 {
-    public class UISounds : MonoBehaviour, ISelectHandler, ISubmitHandler, ICancelHandler, IPointerClickHandler
+    [AutoStaticsCleanup]
+    public partial class UISounds : MonoBehaviour, ISelectHandler, ISubmitHandler, ICancelHandler, IPointerClickHandler
     {
         [SerializeField] private bool ignoreSubmit;
         [SerializeField] private bool ignoreCancel;

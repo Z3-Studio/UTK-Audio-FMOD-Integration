@@ -1,9 +1,10 @@
-﻿using FMODUnity;
-using FMOD.Studio;
-using UnityEngine;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using Unity.Scripting.LifecycleManagement;
+using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 using Z3.Utils;
 
 namespace Z3.Audio.FMODIntegration
@@ -26,7 +27,8 @@ namespace Z3.Audio.FMODIntegration
     /// <summary>
     /// Manage the sound requests and returns a SoundInstance.
     /// </summary>
-    public class AudioManager : Singleton<AudioManager>
+    [AutoStaticsCleanup]
+    public partial class AudioManager : Singleton<AudioManager>
     {
         [Header("UI")]
         [SerializeField] private string untagged = "Untagged";
